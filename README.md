@@ -1,10 +1,16 @@
 # atlas-096-sarah
 
-Harmonic-analysis synthesizer
+**Harmonic imprint** · Excite pitched harmonics from live audio.
+
+![Atlas 096 Harmonic imprint CLAP editor with Analyze, Tilt, Spread and Decay controls](docs/screenshot.png)
+
+[More in Spectrum and repair](https://github.com/offlineartisan/gedk-atlas#spectrum-and-repair) · [Browse all 150 plugins](https://github.com/offlineartisan/gedk-atlas)
 
 ## Background
 
 Built from [getdunne/SARAH](https://github.com/getdunne/SARAH) (MIT) as a real-time stereo CLAP plugin (Instrument / Synth) with an embedded software-rendered Arcade Phosphor UI, ported to pure Rust DSP using [GEDK](https://github.com/offlineartisan/gedk).
+
+Upstream project description — Harmonic-analysis synthesizer
 
 ## Download (Linux & macOS CLAP)
 
